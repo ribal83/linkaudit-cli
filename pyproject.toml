@@ -1,0 +1,12 @@
+[project]
+name = 'linkaudit-cli'
+version = '0.1.0'
+description = 'Report broken and absolute symbolic links as JSON or CSV.'
+requires-python = '>=3.10'
+authors = [{ name = 'L. Ribeiro' }]
+
+[project.scripts]
+linkaudit = 'linkaudit:main'
+
+[tool.setuptools]
+py-modules = ['linkaudit']
